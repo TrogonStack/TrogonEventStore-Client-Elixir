@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
   "bootstrap-sha": "2f5476ae73b35e5a2192eda88aefcf71198a7bfe",
-  "signoff": "SHT Bot <61149376+sht-bot@users.noreply.github.com>",
   "packages": {
     ".": {
       "release-type": "elixir",
