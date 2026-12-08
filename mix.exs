@@ -3,7 +3,7 @@ defmodule Spear.MixProject do
   use Mix.Project
 
   @source_url "https://github.com/TrogonStack/TrogonEventStore-Client-Elixir"
-  @version "0.0.0"
+  @version "0.0.1"
 
   def project do
     [
