@@ -13,6 +13,13 @@ across all EventStoreDB versions v20+.
 
 <!-- ## Unreleased -->
 
+## 0.0.1 (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** run the pull request checks on pull_request ([#7](https://github.com/TrogonStack/TrogonEventStore-Client-Elixir/issues/7)) ([281e731](https://github.com/TrogonStack/TrogonEventStore-Client-Elixir/commit/281e7316ecaa3c58c970c57ef48a69815f922b50))
+
 ## 1.5.0 - 2026-09-10
 
 ### Changed
